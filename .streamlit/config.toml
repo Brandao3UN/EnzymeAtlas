@@ -1,0 +1,22 @@
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+disableDataExport = true
+
+[theme]
+base = "dark"
+primaryColor = "#75CE98"
+backgroundColor = "#191B1D"
+secondaryBackgroundColor = "#222527"
+textColor = "#F1F3F4"
+borderColor = "#35393C"
+font = "sans-serif"
+headingFont = "sans-serif"
+paddingTop = "1rem"
+paddingBottom = "1.25rem"
+baseRadius = "0.65rem"
+buttonRadius = "0.65rem"
+showWidgetBorder = true
+chartCategoricalColors = ["#438D65", "#75CE98", "#D6E99A"]
+dataframeHeaderBackgroundColor = "#292C2F"
+dataframeBorderColor = "#35393C"

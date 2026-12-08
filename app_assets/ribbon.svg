@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 106">
+<defs>
+<linearGradient id="ea-ribbon-color">
+<stop offset="0" stop-color="#438D65" stop-opacity=".08"/>
+<stop offset=".35" stop-color="#438D65" stop-opacity=".8"/>
+<stop offset=".7" stop-color="#75CE98"/>
+<stop offset="1" stop-color="#438D65" stop-opacity=".07"/>
+</linearGradient>
+</defs>
+<g fill="none" stroke="url(#ea-ribbon-color)" stroke-width="2.4">
+<path d="M5 81C72 4 136 9 210 42S319 104 396 63 465 46 505 58"/>
+<path d="M5 57C85 20 148 34 214 61S318 14 378 28 478 77 505 59" opacity=".53"/>
+</g>
+<g fill="#222527" stroke="#438D65" stroke-width="1.8">
+<circle cx="58" cy="51" r="15"/><circle cx="107" cy="58" r="15"/>
+<circle cx="156" cy="73" r="15"/><circle cx="205" cy="54" r="15"/>
+<circle cx="254" cy="69" r="15"/><circle cx="303" cy="53" r="15"/>
+<circle cx="352" cy="39" r="15"/><circle cx="401" cy="40" r="15"/>
+<circle cx="450" cy="55" r="15"/>
+</g>
+<g fill="#F1F3F4" font-family="ui-monospace, monospace" font-size="15" font-weight="600" text-anchor="middle">
+<text x="58" y="56">M</text><text x="107" y="63">K</text><text x="156" y="78">A</text>
+<text x="205" y="59">C</text><text x="254" y="74">V</text>
+<text x="303" y="58">G</text><text x="352" y="44">L</text>
+<text x="401" y="45">C</text><text x="450" y="60">T</text>
+</g>
+</svg>

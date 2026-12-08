@@ -8,23 +8,37 @@ The project is at the initial setup stage. The Python environment and dependenci
 
 ## Python environment
 
-Use CPython **3.15.2**. From the project root, check the interpreter version and create a virtual environment on a fresh checkout:
+Use standard CPython 3.15. The validation baseline is **3.15.2** on macOS
+arm64. The same lockfiles have been checked for Windows x86-64 and Linux
+x86-64 with glibc 2.28-compatible wheels. See
+[MVP validation](docs/mvp_validation.md#platform-compatibility-and-release-status)
+for the distinction between local execution and verification of foreign wheels.
+
+From the project root on macOS or Linux:
 
 ```sh
 python3.15 --version
 python3.15 -m venv .venv
-```
-
-If you already have this project's `.venv`, check it with `.venv/bin/python --version` and reuse it. The commands below invoke the environment's Python directly, so shell activation is optional.
-
-For development, including pytest, install from the development lock and check for dependency conflicts:
-
-```sh
 .venv/bin/python -m pip install --only-binary=:all: --require-hashes -r requirements-dev.txt
 .venv/bin/python -m pip check
+.venv/bin/python -m pytest -q
+.venv/bin/python -m streamlit run app.py
 ```
 
-For runtime dependencies alone, use the same install command with `requirements.txt`. The development lock already includes the runtime dependencies at the same versions. The lock files were resolved on macOS with Apple Silicon. Verify wheel availability and conditional dependencies before using them on another platform.
+From PowerShell on Windows, with CPython 3.15 installed:
+
+```powershell
+py -3.15 --version
+py -3.15 -m venv .venv
+.venv\Scripts\python.exe -m pip install --only-binary=:all: --require-hashes -r requirements-dev.txt
+.venv\Scripts\python.exe -m pip check
+.venv\Scripts\python.exe -m pytest -q
+.venv\Scripts\python.exe -m streamlit run app.py
+```
+
+Use `requirements.txt` in the install command for app runtime only. The
+development lock includes the runtime pins and pytest. An existing compatible
+`.venv` can be reused. These commands do not require shell activation.
 
 ## Dependency updates
 
@@ -50,6 +64,12 @@ place during regeneration so uv can reuse compatible pins. Review the
 resulting dependency diff and verify a clean hash-checked install. Wheel
 verification must evaluate the target platform's markers separately when
 using pip from a foreign operating system.
+
+For eventual Community Cloud use, select **Python 3.15** explicitly and
+point to `app.py` with the root `requirements.txt`. Cloud defaults to 3.12.
+The target Linux resolution was checked locally. A deployment smoke test
+is still needed with the platform's actual interpreter and installer.
+[Community Cloud deployment documentation](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
 
 ## Project structure
 
