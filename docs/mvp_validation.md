@@ -256,7 +256,7 @@ The development lock includes `colorama==0.4.6` for Windows. Altair is
 recorded in `requirements.in` because the application imports it directly.
 The hashes are generated from the Python package index. Repeating the
 documented compilation gave byte-for-byte identical locks.
-[Installation and lock generation](../README.md#dependency-updates)
+[Installation and lock generation](../README.md#development-and-reproducibility)
 
 | Environment | Dependency verification | Tests and app execution |
 |---|---|---|
@@ -285,16 +285,14 @@ visibility. The project keeps its technical guidelines in `AGENTS.md`.
 The locally generated Streamlit skill symlink is ignored because it targets
 the local virtual environment.
 
-Include application source, tests, Streamlit theme configuration, source SVGs
-and CSS, dependency inputs and locks, and design and validation documentation.
-Exclude local environments, caches, secrets, generated data, screenshots and
-temporary validation artifacts. SVG artwork is app-owned. No copied font
-files or externally hosted artwork were identified in the candidate files.
-Project licensing remains a later release decision.
+The application source, dependency locks and editable workspace artwork
+are included in the repository. Curated [release screenshots](screenshots/)
+are kept with the documentation. Local environments, caches, secrets,
+generated datasets and temporary validation artifacts stay out of version
+control. See the [README acknowledgements](../README.md#acknowledgements-and-licensing)
+for the software licence and third-party credits.
 
 **Acceptance status.** Local MVP validation and portable dependency
-resolution passed. The feature branch is ready for the separately approved
-commit and merge step from the verified macOS baseline. Public release and
-deployment still need confirmation of author metadata, license and asset
-attribution review, native Windows/Linux execution checks, and rollout
-verification with request limiting and monitoring.
+resolution passed. Native Windows/Linux execution and approval of the
+author contact in Git history are pending before public release. Hosted
+execution, request limits and monitoring require separate rollout checks.
