@@ -36,6 +36,9 @@ secrets.*
 .idea/
 .vscode/
 
+# Local Streamlit agent skill installed as a virtual-environment symlink
+/.agents/skills/developing-with-streamlit
+
 # macOS system files
 .DS_Store
 .AppleDouble

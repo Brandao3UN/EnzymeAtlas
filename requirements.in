@@ -3,3 +3,5 @@ pandas
 numpy
 biopython
 matplotlib
+altair
+streamlit==1.68.0
